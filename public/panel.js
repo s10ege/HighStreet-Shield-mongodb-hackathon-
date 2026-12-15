@@ -8,7 +8,7 @@ const STATUS_TEXT = {
 };
 
 export function renderStatus(node, status) {
-  node.textContent = STATUS_TEXT[status] ?? status;
+  node.querySelector('.status-text').textContent = STATUS_TEXT[status] ?? status;
   node.className = `status ${status === 'live' || status === 'mock' ? 'live' : 'down'}`;
 }
 
@@ -21,8 +21,20 @@ export function renderCounter({ count, red, amber }, exposures) {
     void count.offsetWidth; // restart the CSS animation
     count.classList.add('bump');
   }
+  count.classList.toggle('hot', total > 0);
   red.textContent = String(reds);
   amber.textContent = String(total - reds);
+}
+
+/** Top banner for the active simulated recall; pass null to hide it. */
+export function renderBanner({ root, title, sub }, recall, exposures) {
+  root.hidden = !recall;
+  if (!recall) return;
+  const allergen = (recall.allergens?.[0] ?? 'allergen').toUpperCase();
+  title.textContent = `${allergen} RECALL`;
+  sub.textContent = exposures.length
+    ? `${exposures.length} shop${exposures.length === 1 ? '' : 's'} within 1.5 km sell it, even under other names`
+    : 'Scanning shops within 1.5 km of Ramen Space…';
 }
 
 function recallItem(recall) {
