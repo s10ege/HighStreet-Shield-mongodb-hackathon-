@@ -15,6 +15,7 @@ const GROW_MS = 900;
 const SCAN_MS = 1600;
 const MAX_PAN_M = 2400; // how far from Ramen Space the camera may go
 const ORBIT_DEG_PER_SEC = 1.5;
+const POPUP_FOCUS_OFFSET = [0, 170]; // px below the padded centre
 const CAMERA = { center: RAMEN_SPACE, zoom: 14.55, pitch: 58, bearing: -25 };
 const PADDING = { top: 40, left: 340, right: 420, bottom: 110 }; // keep clear of HUD, feed, controls
 
@@ -168,6 +169,8 @@ export function createMap(containerId, { onShopClick }) {
     },
     showPopup(coordinates, node) {
       view.closePopup();
+      // Glide the shop below screen centre so the popup clears the recall banner.
+      map.easeTo({ center: coordinates, offset: POPUP_FOCUS_OFFSET, duration: 700 });
       popup = new maplibregl.Popup({ offset: 16, maxWidth: '380px', className: 'shop-popup' })
         .setLngLat(coordinates).setDOMContent(node).addTo(map);
     },

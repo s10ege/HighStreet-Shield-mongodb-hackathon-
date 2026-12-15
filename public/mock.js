@@ -16,6 +16,14 @@ const RAMEN_SPACE = [-0.075, 51.5469];
 const SEARCH_RADIUS_M = 1500;
 const RED_RADIUS_M = 500;
 const EMIT_GAP_MS = 250;
+const RECALLED_PRODUCT = {
+  sesame: 'catering tahini (5 kg tubs)',
+  peanut: 'satay sauce base',
+  nuts: 'ground almond blend',
+  milk: 'dairy-free spread',
+  gluten: 'gluten-free flatbreads',
+  egg: 'vegan mayonnaise',
+};
 
 const SYNONYMS = {
   sesame: ['sesame', 'tahini', 'hummus', 'houmous', 'halva', 'baba ganoush', "za'atar"],
@@ -91,11 +99,12 @@ export function createMockSource() {
 
     async simulate(allergen = 'sesame') {
       const { shops } = await dataPromise;
+      const product = RECALLED_PRODUCT[allergen] ?? `${allergen} ingredient`;
       const recall = {
         _id: `SIM-${Date.now()}`,
-        title: `Undeclared ${allergen} in a supplier ingredient (simulated)`,
+        title: `Simulated: wholesaler recalls ${product} because it contains undeclared ${allergen}`,
         allergens: [allergen],
-        products: ['Supplier batch L2412'],
+        products: [product],
         date: new Date().toISOString().slice(0, 10),
         url: null,
         simulated: true,

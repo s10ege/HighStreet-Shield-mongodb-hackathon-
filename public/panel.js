@@ -1,6 +1,9 @@
 // HUD counter, recall feed and shop popups. Pure rendering, no state.
 import { el } from './dom.js';
 
+// Shops are real FSA-registered businesses; their menus are generated for the demo.
+const MENU_DISCLAIMER = 'Real FSA-registered business · menu is illustrative demo data';
+
 const STATUS_TEXT = {
   live: 'Live · MongoDB change stream',
   down: 'Reconnecting to server…',
@@ -72,6 +75,7 @@ export function popupContent(shop, exposure) {
       el('span', { className: 'level safe', text: 'No exposure' }),
       shop?.menu?.length ? el('h4', { text: 'Menu' }) : null,
       shop?.menu?.length ? el('ul', {}, shop.menu.map((item) => el('li', { text: item }))) : null,
+      el('p', { className: 'disclaimer', text: MENU_DISCLAIMER }),
     ]);
   }
 
@@ -90,5 +94,6 @@ export function popupContent(shop, exposure) {
     )),
     el('h4', { text: 'Checklist' }),
     el('ol', {}, (exposure.checklist ?? []).map((step) => el('li', { text: step }))),
+    el('p', { className: 'disclaimer', text: MENU_DISCLAIMER }),
   ]);
 }

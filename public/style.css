@@ -169,6 +169,7 @@ html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
 .pop h4 { margin: 14px 0 6px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.3px; color: var(--muted); }
 .pop ul, .pop ol { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.55; }
 .pop .via { color: var(--red); font-weight: 700; }
+.pop .disclaimer { margin: 14px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 11px; color: var(--muted); }
 
 /* ---------- Animations ---------- */
 @keyframes bump { 50% { transform: scale(1.12); } }
