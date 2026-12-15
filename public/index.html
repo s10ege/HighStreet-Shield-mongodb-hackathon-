@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HighStreet Shield</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map" aria-label="Map of Dalston food shops"></div>
+
+  <header class="hud">
+    <h1>HighStreet <span>Shield</span></h1>
+    <p class="tagline">Live allergen recall map · Dalston</p>
+    <div class="counter" aria-live="polite">
+      <span id="count">0</span>
+      <span class="counter-label" id="count-label">shops exposed</span>
+    </div>
+    <div class="breakdown">
+      <span class="chip red"><b id="count-red">0</b> within 500 m</span>
+      <span class="chip amber"><b id="count-amber">0</b> within 1.5 km</span>
+    </div>
+    <p class="status" id="status">Connecting…</p>
+  </header>
+
+  <aside class="panel">
+    <h2>Recall feed</h2>
+    <ul id="feed" class="feed"></ul>
+  </aside>
+
+  <footer class="controls">
+    <select id="allergen" aria-label="Allergen">
+      <option>sesame</option>
+      <option>peanut</option>
+      <option>nuts</option>
+      <option>milk</option>
+      <option>gluten</option>
+      <option>egg</option>
+    </select>
+    <button id="simulate" class="btn primary">Simulate sesame recall</button>
+    <button id="reset" class="btn">Reset</button>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,634 @@
+{
+ "shops": [
+  {
+   "_id": 900000,
+   "name": "MOCK BEAN CAFE 1",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.076345,
+     51.55688
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  },
+  {
+   "_id": 900001,
+   "name": "MOCK GRILL HOUSE 2",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.088196,
+     51.545311
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  },
+  {
+   "_id": 900002,
+   "name": "MOCK NOODLE BAR 3",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.092017,
+     51.55019
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  },
+  {
+   "_id": 900003,
+   "name": "MOCK BAKERY 4",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "5",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.0665,
+     51.550919
+    ]
+   },
+   "menu": [
+    "Flat white",
+    "Avocado toast",
+    "Granola bowl",
+    "Hummus wrap",
+    "Banana bread"
+   ]
+  },
+  {
+   "_id": 900004,
+   "name": "MOCK KEBAB 5",
+   "type": "Pub/bar/nightclub",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.060792,
+     51.551638
+    ]
+   },
+   "menu": [
+    "Burger and chips",
+    "Scotch egg",
+    "Ploughman's",
+    "Sunday roast"
+   ]
+  },
+  {
+   "_id": 900005,
+   "name": "MOCK DELI 6",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.087602,
+     51.548294
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  },
+  {
+   "_id": 900006,
+   "name": "MOCK ARMS 7",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "5",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.072153,
+     51.546828
+    ]
+   },
+   "menu": [
+    "Flat white",
+    "Avocado toast",
+    "Granola bowl",
+    "Hummus wrap",
+    "Banana bread"
+   ]
+  },
+  {
+   "_id": 900007,
+   "name": "MOCK CHIPPY 8",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.08675,
+     51.539723
+    ]
+   },
+   "menu": [
+    "Paneer tikka",
+    "Dal",
+    "Samosa",
+    "Mango lassi"
+   ]
+  },
+  {
+   "_id": 900008,
+   "name": "MOCK SPICE 9",
+   "type": "Takeaway/sandwich shop",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.082048,
+     51.541537
+    ]
+   },
+   "menu": [
+    "Chicken satay box",
+    "Pad thai",
+    "Spring rolls",
+    "Egg fried rice"
+   ]
+  },
+  {
+   "_id": 900009,
+   "name": "MOCK FALAFEL 10",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.082146,
+     51.548227
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  },
+  {
+   "_id": 900010,
+   "name": "MOCK BEAN CAFE 11",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "1",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.092875,
+     51.543588
+    ]
+   },
+   "menu": [
+    "Flat white",
+    "Avocado toast",
+    "Granola bowl",
+    "Hummus wrap",
+    "Banana bread"
+   ]
+  },
+  {
+   "_id": 900011,
+   "name": "MOCK GRILL HOUSE 12",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.068911,
+     51.555919
+    ]
+   },
+   "menu": [
+    "Bagels",
+    "Sourdough loaf",
+    "Almond croissant",
+    "Brownie"
+   ]
+  },
+  {
+   "_id": 900012,
+   "name": "MOCK NOODLE BAR 13",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.087532,
+     51.552608
+    ]
+   },
+   "menu": [
+    "Bagels",
+    "Sourdough loaf",
+    "Almond croissant",
+    "Brownie"
+   ]
+  },
+  {
+   "_id": 900013,
+   "name": "MOCK BAKERY 14",
+   "type": "Pub/bar/nightclub",
+   "postcode": "E8 0XX",
+   "rating": "1",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.069163,
+     51.537031
+    ]
+   },
+   "menu": [
+    "Burger and chips",
+    "Scotch egg",
+    "Ploughman's",
+    "Sunday roast"
+   ]
+  },
+  {
+   "_id": 900014,
+   "name": "MOCK KEBAB 15",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.085951,
+     51.553268
+    ]
+   },
+   "menu": [
+    "Flat white",
+    "Avocado toast",
+    "Granola bowl",
+    "Hummus wrap",
+    "Banana bread"
+   ]
+  },
+  {
+   "_id": 900015,
+   "name": "MOCK DELI 16",
+   "type": "Pub/bar/nightclub",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.06899,
+     51.546513
+    ]
+   },
+   "menu": [
+    "Burger and chips",
+    "Scotch egg",
+    "Ploughman's",
+    "Sunday roast"
+   ]
+  },
+  {
+   "_id": 900016,
+   "name": "MOCK ARMS 17",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.061799,
+     51.542053
+    ]
+   },
+   "menu": [
+    "Bagels",
+    "Sourdough loaf",
+    "Almond croissant",
+    "Brownie"
+   ]
+  },
+  {
+   "_id": 900017,
+   "name": "MOCK CHIPPY 18",
+   "type": "Takeaway/sandwich shop",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.062294,
+     51.545762
+    ]
+   },
+   "menu": [
+    "Fish and chips",
+    "Mushy peas",
+    "Battered sausage"
+   ]
+  },
+  {
+   "_id": 900018,
+   "name": "MOCK SPICE 19",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "5",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.090138,
+     51.543343
+    ]
+   },
+   "menu": [
+    "Paneer tikka",
+    "Dal",
+    "Samosa",
+    "Mango lassi"
+   ]
+  },
+  {
+   "_id": 900019,
+   "name": "MOCK FALAFEL 20",
+   "type": "Pub/bar/nightclub",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.079136,
+     51.553242
+    ]
+   },
+   "menu": [
+    "Burger and chips",
+    "Scotch egg",
+    "Ploughman's",
+    "Sunday roast"
+   ]
+  },
+  {
+   "_id": 900020,
+   "name": "MOCK BEAN CAFE 21",
+   "type": "Pub/bar/nightclub",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.079701,
+     51.547088
+    ]
+   },
+   "menu": [
+    "Burger and chips",
+    "Scotch egg",
+    "Ploughman's",
+    "Sunday roast"
+   ]
+  },
+  {
+   "_id": 900021,
+   "name": "MOCK GRILL HOUSE 22",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "5",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.086056,
+     51.549283
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  },
+  {
+   "_id": 900022,
+   "name": "MOCK NOODLE BAR 23",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.083609,
+     51.550252
+    ]
+   },
+   "menu": [
+    "Flat white",
+    "Avocado toast",
+    "Granola bowl",
+    "Hummus wrap",
+    "Banana bread"
+   ]
+  },
+  {
+   "_id": 900023,
+   "name": "MOCK BAKERY 24",
+   "type": "Takeaway/sandwich shop",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.05695,
+     51.548162
+    ]
+   },
+   "menu": [
+    "Fish and chips",
+    "Mushy peas",
+    "Battered sausage"
+   ]
+  },
+  {
+   "_id": 900024,
+   "name": "MOCK KEBAB 25",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "1",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.0804,
+     51.54933
+    ]
+   },
+   "menu": [
+    "Paneer tikka",
+    "Dal",
+    "Samosa",
+    "Mango lassi"
+   ]
+  },
+  {
+   "_id": 900025,
+   "name": "MOCK DELI 26",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.07924,
+     51.545044
+    ]
+   },
+   "menu": [
+    "Bagels",
+    "Sourdough loaf",
+    "Almond croissant",
+    "Brownie"
+   ]
+  },
+  {
+   "_id": 900026,
+   "name": "MOCK ARMS 27",
+   "type": "Takeaway/sandwich shop",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.082826,
+     51.542525
+    ]
+   },
+   "menu": [
+    "Falafel box",
+    "Baba ganoush wrap",
+    "Chips",
+    "Lamb kebab"
+   ]
+  },
+  {
+   "_id": 900027,
+   "name": "MOCK CHIPPY 28",
+   "type": "Takeaway/sandwich shop",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.079378,
+     51.542499
+    ]
+   },
+   "menu": [
+    "Fish and chips",
+    "Mushy peas",
+    "Battered sausage"
+   ]
+  },
+  {
+   "_id": 900028,
+   "name": "MOCK SPICE 29",
+   "type": "Retailers - other",
+   "postcode": "E8 0XX",
+   "rating": "2",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.073058,
+     51.553784
+    ]
+   },
+   "menu": [
+    "Bagels",
+    "Sourdough loaf",
+    "Almond croissant",
+    "Brownie"
+   ]
+  },
+  {
+   "_id": 900029,
+   "name": "MOCK FALAFEL 30",
+   "type": "Restaurant/Cafe/Canteen",
+   "postcode": "E8 0XX",
+   "rating": "3",
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -0.088544,
+     51.541606
+    ]
+   },
+   "menu": [
+    "Full English",
+    "Cheese toastie",
+    "Soup of the day",
+    "Pesto pasta"
+   ]
+  }
+ ],
+ "recalls": [
+  {
+   "_id": "MOCK-AA-01",
+   "title": "Mock: undeclared milk in chocolate bar",
+   "allergens": [
+    "milk"
+   ],
+   "products": [
+    "Chocolate bar"
+   ],
+   "date": "2026-12-10",
+   "url": null,
+   "simulated": false
+  },
+  {
+   "_id": "MOCK-AA-02",
+   "title": "Mock: undeclared peanut in snack mix",
+   "allergens": [
+    "peanut"
+   ],
+   "products": [
+    "Snack mix"
+   ],
+   "date": "2026-12-02",
+   "url": null,
+   "simulated": false
+  }
+ ]
+}
