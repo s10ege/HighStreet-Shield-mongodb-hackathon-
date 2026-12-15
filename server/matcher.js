@@ -37,7 +37,7 @@ async function processRecall(db, recall) {
 }
 
 async function watchInserts(collection, startAtOperationTime, handle) {
-  let options = { startAtOperationTime }
+  let options = startAtOperationTime ? { startAtOperationTime } : {}
   while (true) {
     try {
       const stream = collection.watch([{ $match: { operationType: 'insert' } }], options)
@@ -78,14 +78,14 @@ async function startMatcher(db, broadcast) {
   }
 
   watchInserts(recalls, operationTime, change => serialize(async () => {
-    if (change.clusterTime.lessThanOrEqual(cutoff)) return
+    if (cutoff && change.clusterTime && change.clusterTime.lessThanOrEqual(cutoff)) return
     const recall = change.fullDocument
     broadcast('recall', recall)
     if (recall.simulated === true) await processRecall(db, recall)
   }))
 
   watchInserts(exposures, operationTime, change => {
-    if (change.clusterTime.lessThanOrEqual(cutoff)) return
+    if (cutoff && change.clusterTime && change.clusterTime.lessThanOrEqual(cutoff)) return
     queue.push(change.fullDocument)
     if (!timer) sendNext()
   })
