@@ -1,7 +1,7 @@
 # MongoDB Atlas connection (shared by the team)
 
 ```
-mongodb+srv://sonereroglu2621_db_user:YNgMPo8JXaBmCeuE@cluster0.a8qvdpp.mongodb.net/
+mongodb+srv://sonereroglu2621_db_user:<db_password>@cluster0.a8qvdpp.mongodb.net/
 ```
 
 1. Copy `.env.example` to `.env`.
